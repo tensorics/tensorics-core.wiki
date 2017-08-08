@@ -21,6 +21,6 @@ In general we stick to the one-letter convention wherever possible. Since we rea
 * `R` is used to denote the return type of an expression
 * `C` is used for a type of a coordinate within a tensor
 
-If more then one type parameter is required for the same type, usually, we do not use different letters, but devert to 2-character types, like in the following (exemplary) method signature:
+If more then one type parameter is required for the same type, usually, we do not use different letters, but devert to 2-character types with appended numbers (e.g. C1, C2, C3), like in the following (exemplary) method signature:
 
 `public <C1 extends C> Set<C1> allCoordinatesOfType(Class<C1> coordinateClass);`
