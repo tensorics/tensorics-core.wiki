@@ -11,4 +11,4 @@ Indeed, this was our first try. From this we gained the following experience:
 
 Therefore, we decided to keep it simple: A coordinate can be of any type.
 
-The disadvantage of this decision of course comes with a cost: All type checks on coordinates can only be done at runtime. We are trying to be very strict in this and fail as fast as possible. We feel that this is reasonable compromise to provide all the intended functionality with a reasonable maintainable codebase.
+The disadvantage of this decision of course comes with a cost: All type checks on coordinates can only be done at runtime (while the compile time checks only were of limited use anyhow because of the above reason). We are trying to be very strict in such checks and fail as fast as possible. We feel that this is reasonable compromise to provide all the intended functionality with a reasonable maintainable codebase.
