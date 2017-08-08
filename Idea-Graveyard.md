@@ -6,7 +6,7 @@ Analogous to a java map, which specifies an upper bound parameter for the type o
 `class Tensor<C,V> {...}`
 
 Indeed, this was our first try. From this we gained the following experience:
-* It turned out that dragging this type parameter around through all the transformations and calculation turned out to lead soon to 'generics hell'. 
+* It turned out that dragging this type parameter around through all the transformations and calculation turned out to led very soon to 'generics hell'. 
 * Whenever more than one type was used as coordinates (which is the sole purpose of our tensors - otherwise a simple map would do the job), and if e.g. existing types were to be used and types of different domains are combined (e.g. Instance in a combination with a custom object), one usually anyway ended up in using 'Object' as an upper bound.
 
 Therefore, we decided to keep it simple: A coordinate can be of any type.
