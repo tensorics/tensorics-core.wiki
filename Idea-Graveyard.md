@@ -1,7 +1,7 @@
 Following the example of [guava](https://github.com/google/guava/wiki/IdeaGraveyard), we collect here ideas we rejected throughout the development of tensorics and to give a reasonable good explanation for each of them.
 
 ## Upper bound type parameter for Coordinates
-In parallel to a java map, which specifies an upper bound parameter for the type of keys, it first seemed natural to do the same for coordinates in tensorics. E.g. something like:
+Analogous to a java map, which specifies an upper bound parameter for the type of keys, it seems to be natural to do the same for coordinates in tensorics. E.g. something like:
 
 `class Tensor<C,V> {...}`
 
