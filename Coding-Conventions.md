@@ -12,7 +12,7 @@ In general, we do not use any prefixes for getters and setters (get..., is..., s
 
 Sometimes though it turns out to be useful to stick to the 'is' convention for boolean getters, as it can make the code more fluently readable. However, sometimes other words are used, like 'has', 'can', ... etc. We are not fully strict in this, but what should definitely be avoided are constructs like 'isCanApply()', 'isShouldKeep()', or similar. 
 
-## Names of generic type parameters
+## Generic Type Parameters
 In general we stick to the one-letter convention wherever possible. Since we realized that we are in danger for overusing similar terms very often interchangible (e.g. a 'scalar' could be the value of a tensor, or a e.g. the element of a field), we hereby define some conventions which we try to follow in the codebase (though they are still not fully correctly implementing at the time of writing this):
 * `T` is a general type which can be applied whenever none of the following applies
 * `V` represents the type of the values of a tensor (On purpose we do not use S for scalar here, because a scalar is a separate type in tensorics - a tensor with zero dimensions and exactly one value)
